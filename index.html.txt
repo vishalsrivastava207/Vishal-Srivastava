@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ravi | Digital Marketer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{background:#0f172a;color:#fff;scroll-behavior:smooth;}
+
+header{
+position:fixed;width:100%;top:0;
+display:flex;justify-content:space-between;
+padding:15px 10%;background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);z-index:1000;
+}
+nav a{color:#fff;margin-left:20px;text-decoration:none;}
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:0 10%;}
+.hero h1{font-size:50px;}
+.hero span{color:#38bdf8;}
+
+.btn{
+display:inline-block;margin-top:20px;padding:12px 25px;
+background:#38bdf8;color:#000;border-radius:5px;text-decoration:none;
+}
+
+section{padding:80px 10%;}
+
+.grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;border-radius:15px;
+transition:0.3s;
+}
+.card:hover{transform:translateY(-10px);}
+
+input,textarea{
+width:100%;padding:10px;border:none;border-radius:5px;margin-top:10px;
+}
+
+footer{text-align:center;padding:20px;background:#020617;}
+/* WhatsApp */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:#fff;padding:15px;border-radius:50%;
+text-decoration:none;font-size:20px;
+}
+
+/* Chatbot */
+.chatbot{
+position:fixed;bottom:80px;right:20px;
+width:250px;background:#1e293b;padding:15px;border-radius:10px;
+display:none;
+}
+.chatbot input{margin-top:10px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Ravi Digital</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#case">Case Study</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>I Generate <span>High Quality Leads</span></h1>
+<p>Real Estate | Healthcare | Finance | Services</p>
+<a href="#contact" class="btn">Get Leads Now</a>
+</div>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<div class="card">Real Estate Marketing</div>
+<div class="card">Google Ads / Meta Ads</div>
+<div class="card">Lead Generation</div>
+<div class="card">SEO Growth</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">Godrej Arden</div>
+<div class="card">Bhutani Group</div>
+<div class="card">ACE Projects</div>
+<div class="card">Eldeco & Saya</div>
+</div>
+</section>
+
+<section id="case">
+<h2>Case Studies</h2>
+<div class="grid">
+<div class="card">
+<h3>Real Estate Leads</h3>
+<p>Generated 500+ leads/month in Noida projects</p>
+</div>
+
+<div class="card">
+<h3>Healthcare</h3>
+<p>Reduced CPL by 40% using Facebook Ads</p>
+</div>
+
+<div class="card">
+<h3>Finance</h3>
+<p>Loan campaign with high ROI & conversions</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Get Free Consultation</h2>
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Requirement"></textarea>
+<button class="btn">Submit</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Ravi Digital Marketer</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank">💬</a>
+
+<!-- Chatbot -->
+<div class="chatbot" id="chatbox">
+<p>Hi 👋 Need Leads?</p>
+<input type="text" placeholder="Type..." onkeydown="chat(event)">
+</div>
+
+<script>
+function submitForm(e){
+e.preventDefault();
+alert("Lead Submitted! I will contact you soon.");
+}
+
+document.querySelector('.whatsapp').onclick=function(){
+document.getElementById('chatbox').style.display='block';
+}
+
+function chat(e){
+if(e.key==="Enter"){
+alert("Thanks! We will contact you.");
+}
+}
+</script>
+
+</body>
+</html>
